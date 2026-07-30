@@ -1,0 +1,38 @@
+@ItApi_HostAddress = http://localhost:5110
+
+### Weather forecast (no DB needed)
+GET {{ItApi_HostAddress}}/weatherforecast
+Accept: application/json
+
+### List students
+GET {{ItApi_HostAddress}}/api/students
+Accept: application/json
+
+### Create a student
+POST {{ItApi_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  "name": "Bright Light",
+  "course": "Mechatronics Engineering"
+}
+
+### Delete a student (replace 1 with a real Id)
+DELETE {{ItApi_HostAddress}}/api/students/7
+
+### Login (requires a row in Users with these values)
+POST {{ItApi_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "augustine",
+  "password": "secret"
+}
+### Login (requires a row in Users with these values)
+POST {{ItApi_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "1234"
+}
